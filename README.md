@@ -2,6 +2,7 @@
 
 ![Banner do JavaScript Visualmente](public/assets/javascript-visualmente-og-v2.png)
 
+![Repository Size](https://img.shields.io/github/repo-size/gabrielaraujo-eng/JavaScript-Visualmente)
 ## Sobre o projeto
 
 O **JavaScript Visualmente** é um site gratuito para aprender JavaScript praticando. Ele foi feito para quem está começando e quer entender o que o código faz sem precisar instalar programas.
