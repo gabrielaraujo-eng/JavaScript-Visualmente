@@ -6,7 +6,6 @@
 ![Languages Count](https://img.shields.io/github/languages/count/gabrielaraujo-eng/JavaScript-Visualmente)
 ![Code Size](https://img.shields.io/github/languages/code-size/gabrielaraujo-eng/JavaScript-Visualmente)
 ![Repository Size](https://img.shields.io/github/repo-size/gabrielaraujo-eng/JavaScript-Visualmente)
-![Link Checker](https://github.com/gabrielaraujo-eng/JavaScript-Visualmente/actions/workflows/link-checker.yml/badge.svg)
 ![Deploy Status](https://github.com/gabrielaraujo-eng/JavaScript-Visualmente/actions/workflows/pages.yml/badge.svg)
 
 ## Sobre o projeto
