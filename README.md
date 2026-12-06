@@ -2,6 +2,9 @@
 
 ![Banner do JavaScript Visualmente](public/assets/javascript-visualmente-og-v2.png)
 
+![Top Language](https://img.shields.io/github/languages/top/gabrielaraujo-eng/JavaScript-Visualmente)
+![Languages Count](https://img.shields.io/github/languages/count/gabrielaraujo-eng/JavaScript-Visualmente)
+![Code Size](https://img.shields.io/github/languages/code-size/gabrielaraujo-eng/JavaScript-Visualmente)
 ![Repository Size](https://img.shields.io/github/repo-size/gabrielaraujo-eng/JavaScript-Visualmente)
 ## Sobre o projeto
 
